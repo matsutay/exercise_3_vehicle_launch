@@ -1,4 +1,4 @@
-# exercise_vehicle_launch
+# exercise_3_vehicle_launch
 
 🗃️ This is an archived repository.
 
